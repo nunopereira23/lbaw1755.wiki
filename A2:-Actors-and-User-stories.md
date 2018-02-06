@@ -2,20 +2,14 @@
  
 ## 1. Actors
 
-
-First Header  | Second Header
-------------- | ------------- 
-Content Cell  | Content Cell
-Content Cell  | Content Cell
-
 > Diagram identifying actors and their relationships.
-
 
 | Identifier | Description | Examples |
 | --- | --- | --- |
 | User | Generic user. Has access to public information, such as events and their comments. |  n/a |
-| Signed in user | This user is already authenticated and can create their own events. | n/a |
 | Unregistered | Unauthenticated user. Can register itself or authenticate in the system. | n/a |
+| Signed in user | This user is already authenticated and can create their events. | n/a |
+| Invited user | This user is invited to event and can invite other users for that event. | n/a |
 | Owner | Signed in user who owns their events and can edit event details. | jlopes |
 | Administrator | Authenticated user. Responsible for the management of users and for some specific supervisory and moderation functions. | admin |
 | API | External APIs that can be used to register or authenticate into the system | Google |
