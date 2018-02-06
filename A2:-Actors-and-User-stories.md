@@ -2,7 +2,7 @@
  
 ## 1. Actors
 
-> Diagram identifying actors and their relationships.
+![screenshot from 2018-02-06 16-22-01](https://user-images.githubusercontent.com/11355793/35870625-0470367e-0b5a-11e8-96b7-9625f8a23d5b.png)
 
 | Identifier | Description | Examples |
 | --- | --- | --- |
