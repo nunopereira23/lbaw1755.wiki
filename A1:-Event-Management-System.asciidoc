@@ -1,8 +1,13 @@
 # A1: Event management system
  
-> Our goal is to develop an web application - event management system for users w
+> The main goal is to specify, develop and promote an event management system available through the web for all users who
+are interested in creating, managing and sharing upcoming events with other users.
+
+ 
 > As our lives tend to be more and more busy, it brings the need of properly schedule our events in an organised way. So, it would be very helpful to have a platform that could store and present events in an interactive and user-friendly way, so that their users could manage and better plan their lifes.
+
 > main features
+
 > Any user can sign up for the system and create new events. For each event, user can invite other users who may or may not accept the invitation. User can also share comments, files and organize polls for various reasons, for example for scheduling dates or options.
  
 
