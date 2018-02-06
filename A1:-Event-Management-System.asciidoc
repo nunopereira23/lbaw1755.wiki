@@ -5,14 +5,6 @@
 > main features
 > user profiles
  
-***
+
  
-## Revision history
- 
-Changes made to the first submission:
-1. Item 1
-1. Item 2
- 
-***
- 
-GROUP17xx, xx/xx/2018
+GROUP1755, 06/02/2018
