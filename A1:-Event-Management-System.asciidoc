@@ -4,7 +4,7 @@
 are interested in creating, managing and sharing upcoming events with other users.
 
  
-> As our lives tend to be more and more busy, it brings the need of properly schedule our events in an organised way. So, it would be very helpful to have a platform that could store and present events in an interactive and user-friendly way, so that their users could manage and better plan future events that they want to share with other friends. It would be also very useful for users to search for forthcoming public events nearby to attend. 
+> As our lives tend to be more and more busy, it brings the need of properly schedule our events in an organised way. So, it would be very helpful to have a platform that could store and present events in an interactive and user-friendly way, so that their users could manage and better plan future events that they want to share with other friends. We thought of developing this, also to give the possibility for users to search for forthcoming public events nearby to attend.
 
 > main features
 
