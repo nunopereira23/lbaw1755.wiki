@@ -1,8 +1,6 @@
 # A2: Actors and User stories
  
 ## 1. Actors
- 
-
 | First Header  | Second Header |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
