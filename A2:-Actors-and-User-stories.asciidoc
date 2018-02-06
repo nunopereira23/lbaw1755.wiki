@@ -3,7 +3,16 @@
 ## 1. Actors
  
 > Diagram identifying actors and their relationships.
-> Table identifying actors, including a brief description and examples.
+
+
+| Identifier | Description | Examples |
+| --- | --- | --- |
+| User | Generic user. Has access to public information, such as events and their comments. |  n/a |
+| Signed in user | This user is already authenticated and can create their own events. | n/a |
+| Unregistered | Unauthenticated user. Can register itself or authenticate in the system. |
+| Owner | Signed in user who owns their events and can edit event details. | jlopes |
+| Administrator | Authenticated user. Responsible for the management of users and for some specific supervisory and moderation functions. | admin |
+| API | External APIs that can be used to register or authenticate into the system | Google |
  
 ## 2. User Stories
  
