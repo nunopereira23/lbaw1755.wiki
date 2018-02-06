@@ -1,9 +1,9 @@
 # A1: Event management system
  
-> goals, business context and environment
+> Our goal is to develop an web application - event management system for users w
 > motivation
 > main features
-> user profiles
+> Any user can sign up for the system and create new events. For each event, user can invite other users who may or may not accept the invitation. User can also share comments, files and organize polls for various reasons, for example for scheduling dates or options.
  
 
  
