@@ -40,9 +40,9 @@
 
 | Identifier | Name | Priority | Description |	
 | --- | --- | --- | --- |
-| USxx | Create event | high | As an _Signed in user_, I want to create an event in order to make it available. |
-| USxx | Accept invite | high | As an _Signed in user_, I want to accept an invite to an event in order to say I intend to attend the event. |
-| USxx | Reject invite | high | As an _Signed in user_, I want to reject an invite to an event in order to say I don't intend to attend the event. |
+| USxx | Create event | high | As a _Signed in user_, I want to create an event in order to make it available. |
+| USxx | Accept invite | high | As a _Signed in user_, I want to accept an invite to an event in order to say I intend to attend the event. |
+| USxx | Reject invite | high | As a _Signed in user_, I want to reject an invite to an event in order to say I don't intend to attend the event. |
 
 ### 2.4. Invited user
 
