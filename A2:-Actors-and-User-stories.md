@@ -77,8 +77,8 @@
 ### A1.1. Business rules
 
 | Identifier |	Name |	Description |
-| BR01 | Ownership | Only a user from the same site that the creator of the item (Owner) can lend or register your return |
-| BR02 | Return Date | The return date must be greater than the loan date for one item that has not yet been returned |
+| BR01 | Ownership | Only the owner of the event can make changes in the event details. |
+| BR02 | Date of event | The date of the event can not be in the past. |
 
 ### A1.2. Technical requirements
  
@@ -93,10 +93,8 @@
 | TR07 | Database |  The PostgreSQL 9.4 database management system must be used. |
 | TR08 | Security |  The system shall protect information from unauthorised access through the use of an authentication and verification system. |
 | TR09 | Robustness | The system must be prepared to handle and continue operating when runtime errors occur. |
-| TR10 | Robustness | The system must be prepared to handle and continue operating when runtime errors occur. |
-| TR11 | Robustness | The system must be prepared to handle and continue operating when runtime errors occur. |
-| TR12 | Scalability | The system must be prepared to deal with the growth in the number of users and their actions. |
-| TR13 | Ethics | The system must respect the ethical principles in software development (for example, the password must be stored encrypted to ensure that only the owner knows it). |
+| TR10 | Scalability | The system must be prepared to deal with the growth in the number of users and their actions. |
+| TR11 | Ethics | The system must respect the ethical principles in software development (for example, the password must be stored encrypted to ensure that only the owner knows it). |
 
 ### A1.3. Restrictions
 
