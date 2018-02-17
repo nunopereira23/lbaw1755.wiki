@@ -19,24 +19,24 @@
 > User stories organized by actor.
 > For each actor, a table containing a line for each user story, and for each user story: an identifier, a name, a priority, and a description (following the recommended structure).
  
-### 2.1. Unregistered
+### 2.1. User
 
 | Identifier | Name | Priority | Description |	
 | --- | --- | --- | --- |
-| US01 | Log in | high | As an _Unregistered_, I want to authenticate into the system in order to be able to access privileged information. |
-| US02 | Register | high | As an _Unregistered_, I want to register myself into the system in order to be able to authenticate myself into the system. |
-| US03 | Home page | high | As an _Unregistered_, I want to access the home page in order to obtain a general idea about the purpose of the website. |
-| US04 | About page | high | As an _Unregistered_, I want to access the about page in order to obtain a detailed idea about the purpose of the website. |
-
+| US01 | Home page | high | As an _User_, I want to access the home page in order to obtain a general idea what can i do on the website. |
+| US02 | About page | high | As an _User_, I want to access the about page in order to obtain a detailed idea about the purpose of the website. |
+| US03 | Register | high | As an _User_, I want to register myself into the system in order to be able to authenticate myself into the system and to be able to use more funcionalities. |
+| US04 | Sign in | high | As an _User_, if I am already registered in the system, I want to sign in myself into the system in order to be able to use more funcionalities. |
  
-### 2.2. User
+### 2.2. Unregistered
 
 | Identifier | Name | Priority | Description |	
 | --- | --- | --- | --- |
-| US05 | Search | high | As an _User_, I want to consult public information in order to have access to events and their comments. |
-| US06 | Profile | high | As an _User_, I want to consult my profile information in order to change it as I see fit. |
+| US05 | Register | high | As an _User_, I want to register myself into the system in order to be able to authenticate myself into the system and to be able to use more funcionalities. |
+| US04 | Search | high | As an _Unregistered_, I want to consult public information in order to have access to events and their comments. |
+| US05 | Profile | high | As an _Unregistered_, I want to consult my profile information in order to change it as I see fit. |
 
-### 2.3. Signed in user
+### 2.3. Registered user
 
 | Identifier | Name | Priority | Description |	
 | --- | --- | --- | --- |
