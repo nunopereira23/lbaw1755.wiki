@@ -70,28 +70,20 @@
 | USxx | Remove content | high | As an _Administrator_, I want to remove unwanted content in any event in order to regulate the website. |
 | USxx | Accept user | high | As an _Administrator_, I want to accept the registration of an user in order to make it able for him to access privileged information. |
 | USxx | Ban user | high | As an _Administrator_, I want to remove the access to privileged information for an user in order to remove an unwanted or inactive user. |
+ 
+## A1. Annex: Supplementary requirements
+ 
 
- 
-## A1. Annex: Supplementary requirements
- 
-> Annex including business rules, technical requirements, and restrictions.
-> For each subsection, a table containing identifiers, names, and descriptions for each requirement.
- 
-## A1. Annex: Supplementary requirements
- 
-> Annex including business rules, technical requirements, and restrictions.
-> For each subsection, a table containing identifiers, names, and descriptions for each requirement.
- 
 ### A1.1. Business rules
 
-|Identifier |	Name |	Description
-|BR01 |	Ownership |	Only a user from the same site that the creator of the item (Owner) can lend or register your return
-|BR02 |	Return Date "	The return date must be greater than the loan date for one item that has not yet been returned 
+| Identifier |	Name |	Description |
+| BR01 | Ownership | Only a user from the same site that the creator of the item (Owner) can lend or register your return |
+| BR02 | Return Date | The return date must be greater than the loan date for one item that has not yet been returned |
 
 ### A1.2. Technical requirements
  
 | Identifier | Name | Description |	
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | TR01 | Availability |  The system must be available 99 percent of the time in each 24-hour period. |
 | TR02 | Accessibility |  The system must ensure that everyone can access the pages, regardless of whether they have any handicap or not, or the Web browser they use. |
 | TR03 | Usability |  The system should be simple and easy to use. |
@@ -109,5 +101,5 @@
 ### A1.3. Restrictions
 
 | Identifier | Name | Description |	
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | C01 | Deadline |  The system should be ready on 28. 05. 2018 for the final presentation and discussion. |
