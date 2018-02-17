@@ -77,8 +77,37 @@
 > Annex including business rules, technical requirements, and restrictions.
 > For each subsection, a table containing identifiers, names, and descriptions for each requirement.
  
-### A1.1. Business rules
+## A1. Annex: Supplementary requirements
  
+> Annex including business rules, technical requirements, and restrictions.
+> For each subsection, a table containing identifiers, names, and descriptions for each requirement.
+ 
+### A1.1. Business rules
+
+|Identifier |	Name |	Description
+|BR01 |	Ownership |	Only a user from the same site that the creator of the item (Owner) can lend or register your return
+|BR02 |	Return Date "	The return date must be greater than the loan date for one item that has not yet been returned 
+
 ### A1.2. Technical requirements
  
+| Identifier | Name | Description |	
+| --- | --- | --- | --- |
+| TR01 | Availability |  The system must be available 99 percent of the time in each 24-hour period.
+| TR02 | Accessibility |  The system must ensure that everyone can access the pages, regardless of whether they have any handicap or not, or the Web browser they use.
+| TR03 | Usability |  The system should be simple and easy to use.
+| TR04 | Performance | The system should be fast enough to ensure the user's attention.
+| TR05 | Web Application |  The system should be implemented as a Web application with dynamic pages (HTML5, JavaScript, CSS3 and PHP).
+| TR06 | Portability |  The server-side system should work across multiple platforms (Linux, Mac OS, etc.)
+| TR07 | Database |  The PostgreSQL 9.4 database management system must be used.
+| TR08 | Security |  The system shall protect information from unauthorised access through the use of an authentication and verification system.
+| TR09 | Robustness | The system must be prepared to handle and continue operating when runtime errors occur.
+| TR10 | Robustness | The system must be prepared to handle and continue operating when runtime errors occur.
+| TR11 | Robustness | The system must be prepared to handle and continue operating when runtime errors occur.
+| TR12 | Scalability | The system must be prepared to deal with the growth in the number of users and their actions.
+| TR13 | Ethics | The system must respect the ethical principles in software development (for example, the password must be stored encrypted to ensure that only the owner knows it).
+
 ### A1.3. Restrictions
+
+| Identifier | Name | Description |	
+| --- | --- | --- | --- |
+| C01 | Deadline |  The system should be ready on 28. 05. 2018 for the final presentation and discussion.
