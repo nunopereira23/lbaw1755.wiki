@@ -7,8 +7,8 @@
 | Identifier | Description | Examples |
 | --- | --- | --- |
 | User | Generic user. Has access to public information, such as events and their comments. |  n/a |
-| Unregistered | Unauthenticated user. Can register itself or authenticate in the system. | n/a |
-| Signed in user | This user is already authenticated and can create their events. | n/a |
+| Visitor| Unauthenticated user. Can register itself or sign in. | n/a |
+| Signed in user | This user is already signed in and can create their events. | n/a |
 | Invited user | This user is invited to event and can invite other users for that event. | n/a |
 | Owner | Signed in user who owns their events and can edit event details. | jlopes |
 | Administrator | Authenticated user. Responsible for the management of users and for some specific supervisory and moderation functions. | admin |
@@ -16,57 +16,56 @@
  
 ## 2. User Stories
 
-### 2.1. User
+### 2.1. Visitor
 
 | Identifier | Name | Priority | Description |	
 | --- | --- | --- | --- |
-| US01 | Home page | high | As an _User_, I want to access the home page in order to obtain a general idea what can i do on the website. |
-| US02 | About page | high | As an _User_, I want to access the about page in order to obtain a detailed idea about the purpose of the website. |
-| US03 | Register | high | As an _User_, I want to register myself into the system in order to be able to authenticate myself into the system and to be able to use more funcionalities. |
-| US04 | Sign in | high | As an _User_, if I am already registered in the system, I want to sign in myself into the system in order to be able to use more funcionalities. |
+| US01 | Register | high | As an _Visitor_, I want to register myself into the system in order to be able to authenticate myself into the system. |
+| US02 | Sign in | high | As the _Visitor_, if I am already registered in the system, I want to sign in myself into the system in order to be able to use more funcionalities and access privileged information. |
  
-### 2.2. Unregistered
+### 2.2. User
 
 | Identifier | Name | Priority | Description |	
 | --- | --- | --- | --- |
-| US05 | Register | high | As an _User_, I want to register myself into the system in order to be able to authenticate myself into the system and to be able to use more funcionalities. |
-| US04 | Search | high | As an _Unregistered_, I want to consult public information in order to have access to events and their comments. |
-| US05 | Profile | high | As an _Unregistered_, I want to consult my profile information in order to change it as I see fit. |
+| US03 | Home page | high | As an _User_, I want to access the home page in order to obtain a general idea what can i do on the website. |
+| US04 | About page | high | As an _User_, I want to access the about page in order to obtain a detailed idea about the purpose of the website. |
+| US05 | Search | high | As an _User_, I want to consult public information in order to have access to events and their comments. |
 
-### 2.3. Registered user
+### 2.3. Signed in user
 
 | Identifier | Name | Priority | Description |	
 | --- | --- | --- | --- |
-| USxx | Create event | high | As a _Signed in user_, I want to create an event in order to make it available. |
-| USxx | Accept invite | high | As a _Signed in user_, I want to accept an invite to an event in order to say I intend to attend the event. |
-| USxx | Reject invite | high | As a _Signed in user_, I want to reject an invite to an event in order to say I don't intend to attend the event. |
+| US06 | Create event | high | As a _Signed in user_, I want to create an event in order to make it available. |
+| US07 | Invite user | high | As a _Signed in user_, I want to invite other users on my created events. |
+| US08 | Profile | high | As an _Signed in user_, I want to consult my profile information in order to change it as I see fit. |
+| US09 | Create thread | high | As an _Signed in user_, I want to create a thread in an event in order to introduce a topic of discussion. |
+| US10 | Comment thread | high | As an _Signed in user_, I want to comment a thread in the event in order to voice my opinion. |
+| US11 | Share image | high | As an _Signed in user_, I want to share an image in the event in order to  allow other invited users to see it. |
+| US12 | Share file | high | As an _Signed in user_, I want to share a file in the event in order to  allow other invited users to access it. |
+| US13 | Create poll | high | As an _Signed in user_, I want to create a poll in the event in order to get the invited users' opinion in a simplified approach. |
 
 ### 2.4. Invited user
 
 | Identifier | Name | Priority | Description |	
 | --- | --- | --- | --- |
-| USxx | Invite user | high | As an _Invited user_, I want to invite another user in order to allow him to attend the event. |
-| USxx | Create thread | high | As an _Invited user_, I want to create a thread in an event in order to introduce a topic of discussion. |
-| USxx | Comment thread | high | As an _Invited user_, I want to comment a thread in the event in order to voice my opinion. |
-| USxx | Share image | high | As an _Invited user_, I want to share an image in the event in order to  allow other invited users to see it. |
-| USxx | Share file | high | As an _Invited user_, I want to share a file in the event in order to  allow other invited users to access it. |
-| USxx | Create poll | high | As an _Invited user_, I want to create a poll in the event in order to get the invited users' opinion in a simplified approach. |
+| US14 | Invite user | high | As an _Invited user_, I want to invite another user in order to allow him to attend the event i was invited to. |
+| US15 | React to invitation | high | As a _Invited user_, I want to express my opinion to invitation from other user. |
 
 ### 2.5. Owner
 
 | Identifier | Name | Priority | Description |	
 | --- | --- | --- | --- |
-| USxx | Event details | high | As an _Owner_, I want to change the event details in order to make event's information accurate. |
-| USxx | Remove user | high | As an _Owner_, I want to remove an unwanted user from the event in order to revoke the unwated user's event invitation. |
-| USxx | Remove content | high | As an _Owner_, I want to remove unwanted content in the event in order to regulate the event. |
+| US16 | Event details | high | As an _Owner_, I want to change the event details in order to make event's information accurate. |
+| US17 | Remove user | high | As an _Owner_, I want to remove an unwanted user from the event in order to revoke the unwated user's event invitation. |
+| US18 | Remove content | high | As an _Owner_, I want to remove unwanted content in the event in order to regulate the event. |
 
 ### 2.6. Administrator
 
 | Identifier | Name | Priority | Description |	
 | --- | --- | --- | --- |
-| USxx | Remove content | high | As an _Administrator_, I want to remove unwanted content in any event in order to regulate the website. |
-| USxx | Accept user | high | As an _Administrator_, I want to accept the registration of an user in order to make it able for him to access privileged information. |
-| USxx | Ban user | high | As an _Administrator_, I want to remove the access to privileged information for an user in order to remove an unwanted or inactive user. |
+| US19 | Remove content | high | As an _Administrator_, I want to remove unwanted content in any event in order to regulate the website. |
+| US20 | Accept user | high | As an _Administrator_, I want to accept the registration of an user in order to make it able for him to access privileged information. |
+| US21 | Ban user | high | As an _Administrator_, I want to remove the access to privileged information for an user in order to remove an unwanted or inactive user. |
  
 ## A1. Annex: Supplementary requirements
  
