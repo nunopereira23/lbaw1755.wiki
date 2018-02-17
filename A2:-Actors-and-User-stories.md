@@ -15,10 +15,7 @@
 | API | External APIs that can be used to register or authenticate into the system | Google |
  
 ## 2. User Stories
- 
-> User stories organized by actor.
-> For each actor, a table containing a line for each user story, and for each user story: an identifier, a name, a priority, and a description (following the recommended structure).
- 
+
 ### 2.1. User
 
 | Identifier | Name | Priority | Description |	
@@ -73,10 +70,10 @@
  
 ## A1. Annex: Supplementary requirements
  
-
 ### A1.1. Business rules
 
 | Identifier |	Name |	Description |
+| --- | --- | --- |
 | BR01 | Ownership | Only the owner of the event can make changes in the event details. |
 | BR02 | Date of event | The date of the event can not be in the past. |
 
