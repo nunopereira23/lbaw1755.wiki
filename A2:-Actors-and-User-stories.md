@@ -81,7 +81,7 @@
 | Identifier | Name | Description |	
 | --- | --- | --- |
 | TR01 | Availability |  The system must be available 99 percent of the time in each 24-hour period. |
-| TR02 | Accessibility |  The system must ensure that everyone can access the pages, regardless of whether they have any handicap or not, or the Web browser they use. |
+| TR02 | Accessibility |  The system must be accessible on different Web browsers. |
 | TR03 | Usability |  The system should be simple and easy to use. |
 | TR04 | Performance | The system should be fast enough to ensure the user's attention. |
 | TR05 | Web Application |  The system should be implemented as a Web application with dynamic pages (HTML5, JavaScript, CSS3 and PHP). |
