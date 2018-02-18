@@ -29,43 +29,44 @@
 | --- | --- | --- | --- |
 | US03 | Home page | high | As an _User_, I want to access the home page in order to obtain a general idea what can i do on the website. |
 | US04 | About page | high | As an _User_, I want to access the about page in order to obtain a detailed idea about the purpose of the website. |
-| US05 | Search | high | As an _User_, I want to consult public information in order to have access to events and their comments. |
+| US05 | Events page | high | As an _User_, I want to access the events page in order to access all public events. |
+| US06 | Search | high | As an _User_, I want to consult public information in order to have access to events and their comments. |
 
 ### 2.3. Signed in user
 
 | Identifier | Name | Priority | Description |	
 | --- | --- | --- | --- |
-| US06 | Create event | high | As a _Signed in user_, I want to create an event in order to make it available. |
-| US07 | Invite user | high | As a _Signed in user_, I want to invite other users on my created events. |
-| US08 | Profile | high | As an _Signed in user_, I want to consult my profile information in order to change it as I see fit. |
-| US09 | Create thread | high | As an _Signed in user_, I want to create a thread in an event in order to introduce a topic of discussion. |
-| US10 | Comment thread | high | As an _Signed in user_, I want to comment a thread in the event in order to voice my opinion. |
-| US11 | Share image | high | As an _Signed in user_, I want to share an image in the event in order to  allow other invited users to see it. |
-| US12 | Share file | high | As an _Signed in user_, I want to share a file in the event in order to  allow other invited users to access it. |
-| US13 | Create poll | high | As an _Signed in user_, I want to create a poll in the event in order to get the invited users' opinion in a simplified approach. |
+| US07 | Create event | high | As a _Signed in user_, I want to create an event in order to make it available. |
+| US08 | Invite user | high | As a _Signed in user_, I want to invite other users on my created events. |
+| US09 | Profile | high | As an _Signed in user_, I want to consult my profile information in order to change it as I see fit. |
+| US10 | Create thread | high | As an _Signed in user_, I want to create a thread in an event in order to introduce a topic of discussion. |
+| US11 | Comment thread | high | As an _Signed in user_, I want to comment a thread in the event in order to voice my opinion. |
+| US12 | Share image | high | As an _Signed in user_, I want to share an image in the event in order to  allow other invited users to see it. |
+| US13 | Share file | high | As an _Signed in user_, I want to share a file in the event in order to  allow other invited users to access it. |
+| US14 | Create poll | high | As an _Signed in user_, I want to create a poll in the event in order to get the invited users' opinion in a simplified approach. |
 
 ### 2.4. Invited user
 
 | Identifier | Name | Priority | Description |	
 | --- | --- | --- | --- |
-| US14 | Invite user | high | As an _Invited user_, I want to invite another user in order to allow him to attend the event i was invited to. |
-| US15 | React to invitation | high | As a _Invited user_, I want to express my opinion to invitation from other user. |
+| US15 | Invite user | high | As an _Invited user_, I want to invite another user in order to allow him to attend the event i was invited to. |
+| US16 | React to invitation | high | As a _Invited user_, I want to express my opinion to invitation from other user. |
 
 ### 2.5. Owner
 
 | Identifier | Name | Priority | Description |	
 | --- | --- | --- | --- |
-| US16 | Event details | high | As an _Owner_, I want to change the event details in order to make event's information accurate. |
-| US17 | Remove user | high | As an _Owner_, I want to remove an unwanted user from the event in order to revoke the unwated user's event invitation. |
-| US18 | Remove content | high | As an _Owner_, I want to remove unwanted content in the event in order to regulate the event. |
+| US17 | Event details | high | As an _Owner_, I want to change the event details in order to make event's information accurate. |
+| US18 | Remove user | high | As an _Owner_, I want to remove an unwanted user from the event in order to revoke the unwated user's event invitation. |
+| US19 | Remove content | high | As an _Owner_, I want to remove unwanted content in the event in order to regulate the event. |
 
 ### 2.6. Administrator
 
 | Identifier | Name | Priority | Description |	
 | --- | --- | --- | --- |
-| US19 | Remove content | high | As an _Administrator_, I want to remove unwanted content in any event in order to regulate the website. |
-| US20 | Accept user | high | As an _Administrator_, I want to accept the registration of an user in order to make it able for him to access privileged information. |
-| US21 | Ban user | high | As an _Administrator_, I want to remove the access to privileged information for an user in order to remove an unwanted or inactive user. |
+| US20 | Remove content | high | As an _Administrator_, I want to remove unwanted content in any event in order to regulate the website. |
+| US21 | Accept user | high | As an _Administrator_, I want to accept the registration of an user in order to make it able for him to access privileged information. |
+| US22 | Ban user | high | As an _Administrator_, I want to remove the access to privileged information for an user in order to remove an unwanted or inactive user. |
  
 ## A1. Annex: Supplementary requirements
  
