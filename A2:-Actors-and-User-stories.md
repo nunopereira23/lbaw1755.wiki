@@ -2,7 +2,7 @@
  
 ## 1. Actors
 
-![screenshot from 2018-02-17 22-40-49](https://user-images.githubusercontent.com/11355793/36346284-aa98d6e6-1433-11e8-88e9-cbb9ae407bf4.png)
+![](https://i.imgur.com/vIk4tkm.png)
 
 | Identifier | Description | Examples |
 | --- | --- | --- |
