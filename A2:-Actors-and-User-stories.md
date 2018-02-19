@@ -1,5 +1,3 @@
-# A2: Actors and User stories
- 
 ## 1. Actors
 
 ![](https://i.imgur.com/vIk4tkm.png)
