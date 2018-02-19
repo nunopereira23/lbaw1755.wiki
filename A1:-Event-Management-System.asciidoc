@@ -1,4 +1,4 @@
-# A1: Event management system - I am in!
+# I am in!
  
 > The main goal is to specify, develop and promote an event management system available through the web for all users who
 are interested in creating, managing and sharing upcoming events with other users.
