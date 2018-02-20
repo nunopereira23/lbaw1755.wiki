@@ -8,7 +8,8 @@
 > Each screen must be identified in the sitemap.
 > Multiple pages of the same screen (e.g. student profile in SIGARRA) are presented as page stacks.
 
- 
+![sitemap](https://user-images.githubusercontent.com/11355793/36432524-4f5c7e9c-1652-11e8-82d8-b94266e2faf4.png) 
+
 ## 3. Storyboards
  
 > Storyboards for the main use cases of the system.
