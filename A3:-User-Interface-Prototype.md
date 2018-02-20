@@ -7,6 +7,7 @@
 > Sitemap presenting the overall structure of the web application.
 > Each screen must be identified in the sitemap.
 > Multiple pages of the same screen (e.g. student profile in SIGARRA) are presented as page stacks.
+
  
 ## 3. Storyboards
  
