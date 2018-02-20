@@ -1,6 +1,6 @@
 ## 1. Actors
 
-![](https://imgur.com/FqGqudj)
+![](https://imgur.com/a/EBo1U)
 
 | Identifier | Description | Examples |
 | --- | --- | --- |
